@@ -65,7 +65,11 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> March :sparkles: </h2></summary>
   
+- [PyCon SK 2027](https://pycon.sk/)
+    > Date: 12 March – 13 March, 2027 || Mode: Hybrid || Location: FIIT STU, Bratislava, Slovakia.
 
+- [Agentics Day: MCP + Agents Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/)
+    > Date: 15 March, 2027 || Mode: In-Person || Location: Barcelona, Spain.
 
 </details>
 
