@@ -48,7 +48,9 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 <details open>
  <summary><h2> January :sparkles: </h2></summary>
-  
+
+- [PyCon CI 2027](https://pycon.ci/)
+    > Date: 22nd-23rd January, 2027 || Mode: In-person || Location: Abidjan, Côte d'Ivoire.
 
   
 </details>
