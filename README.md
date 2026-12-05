@@ -167,8 +167,21 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> October :sparkles: </h2></summary>
 
- 
-  
+- [OCP Global Summit 2027](https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit)
+    > Date: 4th - 7th October, 2027 || Mode: In-person || Location: Moscone Center, San Francisco, CA, USA.
+
+- [PyTorch Conference 2027](https://events.linuxfoundation.org/pytorch-conference-2027/)
+    > Date: 6th - 7th October, 2027 || Mode: In-person || Location: San Jose, CA, USA.
+
+- [ROSCon Global 2027](https://roscon.ros.org/2027/)
+    > Date: 12th - 14th October, 2027 || Mode: In-person || Location: ICE Kraków Congress Centre, Kraków, Poland.
+
+- [Open Source Summit Korea 2027](https://events.linuxfoundation.org/open-source-summit-korea/)
+    > Date: 14th - 15th October, 2027 || Mode: In-person || Location: Seoul, South Korea.
+
+- [All Things Open 2027](https://allthingsopen.org/events/all-things-open-2027)
+    > Date: 17th - 19th October, 2027 || Mode: In-person || Location: Raleigh Convention Center, Raleigh, NC, USA.
+
 </details>
 
 <details open>
