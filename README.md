@@ -169,6 +169,9 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [Open Nexus India 2027](https://events.linuxfoundation.org/open-nexus-india/)
     > Date: 9th - 10th September, 2027 || Mode: Pending || Location: Bengaluru, India.
 
+- [DjangoCon US 2027](https://2027.djangocon.us/)
+    > Date: 13th - 17th September, 2027 || Mode: Pending || Location: Riverside Convention Center, Riverside, California, USA.
+
 - [AGNTCon + MCPCon Europe 2027](https://events.linuxfoundation.org/agntcon-mcpcon-europe-2027/)
     > Date: 15th - 16th September, 2027 || Mode: In-person || Location: London, England.
 
