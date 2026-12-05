@@ -78,12 +78,42 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 <details open>
  <summary><h2> March :sparkles: </h2></summary>
-  
+
+- [PGConf India 2027](https://pgconf.in/)
+    > Date: 2nd - 5th March, 2027 || Mode: In-person || Location: Sheraton Grand Hotel at Brigade Gateway, Bengaluru, India.
+
+- [FOSSASIA PGDay 2027](https://www.postgresql.org/about/event/fossasia-pgday-2027-returns-to-thailand-on-march-9-cfp-open-2611/)
+    > Date: 9th March, 2027 || Mode: In-person || Location: Bangkok, Thailand.
+
 - [PyCon SK 2027](https://pycon.sk/)
     > Date: 12 March – 13 March, 2027 || Mode: Hybrid || Location: FIIT STU, Bratislava, Slovakia.
 
 - [Agentics Day: MCP + Agents Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/)
     > Date: 15 March, 2027 || Mode: In-Person || Location: Barcelona, Spain.
+
+- [Nordic PGDay 2027](https://2027.nordicpgday.org/)
+    > Date: 16th March, 2027 || Mode: In-person || Location: Courtyard Kungsholmen, Stockholm, Sweden.
+
+- [pgDay Paris 2027](https://2027.pgday.paris/)
+    > Date: 18th March, 2027 || Mode: In-person || Location: Paris Marriott Opera Ambassador, Paris, France.
+
+- [KCD Beijing 2027](https://www.cncf.io/kcds/)
+    > Date: 20th March, 2027 || Mode: In-person || Location: Beijing, China.
+
+- [Chemnitzer Linux-Tage 2027](https://chemnitzer.linux-tage.de/)
+    > Date: 20th - 21st March, 2027 || Mode: In-person || Location: Chemnitz, Germany.
+
+- [DrupalCon Orlando 2027](https://events.drupal.org/orlando2027)
+    > Date: 22nd - 25th March, 2027 || Mode: In-person || Location: Hyatt Regency Grand Cypress Resort, Orlando, FL, USA.
+
+- [KCD Bangkok 2027](https://www.cncf.io/kcds/)
+    > Date: 25th March, 2027 || Mode: In-person || Location: Bangkok, Thailand.
+
+- [POSETTE: An Event for Postgres 2027](https://www.postgresql.org/about/event/posette-an-event-for-postgres-2027-2615/)
+    > Date: 30th - 31st March, 2027 || Mode: Virtual || Location: Online.
+
+- [GW Open Source Conference (GW OSCON) 2027](https://ospo.gwu.edu/open-source-conference-gw-oscon-2027)
+    > Date: 31st March - 1st April, 2027 || Mode: In-person || Location: Washington, D.C., USA.
 
 </details>
 
