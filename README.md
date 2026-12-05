@@ -1,6 +1,6 @@
 # <p align="center"> Open Source Events to attend in 2027 :sparkles: </p>
 
-This is a collection of Open Source events or conferences to look out for in 2026.
+This is a collection of Open Source events or conferences to look out for in 2027.
 
 How can you make the best out of these events or conferences?
 
@@ -81,6 +81,7 @@ The calendar is automatically updated daily, ensuring you always have the latest
  <summary><h2> April :sparkles: </h2></summary>
 
 - [Southern California Linux Expo - SCaLE 24x](https://www.socallinuxexpo.org/)
+<<<<<<< HEAD
     > Date: 1st - 4th April, 2027 || Mode: In-person || Location: Pasadena, California, USA.
 
 - [WordCamp Asia 2027](https://asia.wordcamp.org/2027/)
@@ -94,12 +95,20 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 - [PyTexas 2027](https://pytexas.org/2027)
     > Date: 16th - 18th April, 2027 || Mode: In-person || Location: Austin Central Library, Austin, Texas, USA.
+=======
+    > Date: 1st - 4th April, 2027 || Mode: In-person || Location: Pasadena, CA, USA.
+>>>>>>> 8e72936 (august events batch 1)
 
 - [foss-north 2027](https://foss-north.se/2027/)
     > Date: 19th - 20th April, 2027 || Mode: In-person || Location: Gothenburg, Sweden.
 
+<<<<<<< HEAD
 - [PyCon DE 2027](https://2027.pycon.de/)
     > Date: 20th - 22nd April, 2027 || Mode: In-person || Location: HCC Heidelberg, Heidelberg, Germany.
+=======
+- [LinuxFest Northwest 2027](https://www.linuxfestnorthwest.org/)
+    > Date: 23rd - 25th April, 2027 || Mode: In-person || Location: Bellingham, Washington, USA.
+>>>>>>> 8e72936 (august events batch 1)
 
 </details>
 
@@ -153,7 +162,26 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> August :sparkles: </h2></summary>
 
+- [FOSSY 2027 (Free and Open Source Software Yearly)](https://sfconservancy.org/fossy/)
+    > Date: 5th - 8th August, 2027 || Mode: In-person || Location: Vancouver, Canada (University of British Columbia).
 
+- [EuroSciPy 2027](https://euroscipy.org/)
+    > Date: 16th - 21st August, 2027 || Mode: In-person || Location: Leipzig, Germany.
+
+- [Wikimania 2027](https://wikimania.wikimedia.org/wiki/2027:Wikimania)
+    > Date: 18th - 21st August, 2027 || Mode: Hybrid || Location: Santiago, Chile & Online.
+
+- [ConTeXt Meeting 2027](https://meeting.contextgarden.net/2027/)
+    > Date: 21st - 28th August, 2027 || Mode: In-person || Location: Rumein, Switzerland.
+
+- [FOSS4G 2027 (Free and Open Source Software for Geospatial)](https://2027.foss4g.org/)
+    > Date: 23rd - 29th August, 2027 || Mode: In-person || Location: Bristol, United Kingdom.
+
+- [FOSINT-SI 2027 (Foundations of Open Source Intelligence & Security Informatics)](https://fosint-si.github.io/)
+    > Date: 23rd - 26th August, 2027 || Mode: In-person || Location: Athens, Greece.
+
+- [ETHGlobal Tokyo 2027](https://ethglobal.com/events/tokyo2027)
+    > Date: 23rd - 25th August, 2027 || Mode: In-person || Location: Tokyo, Japan.
 
 </details>
 
