@@ -205,6 +205,11 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> December :sparkles: </h2></summary>
 
+- [Open Source Summit Japan 2027](https://events.linuxfoundation.org/open-source-summit-japan-2027/)
+    > Date: 6th - 8th December, 2027 || Mode: In-person || Location: Tokyo, Japan.
+
+- [Open Compliance Summit 2027](https://events.linuxfoundation.org/open-compliance-summit-2027/)
+    > Date: 9th - 10th December, 2027 || Mode: In-person || Location: Tokyo, Japan.
 
 </details>
 
