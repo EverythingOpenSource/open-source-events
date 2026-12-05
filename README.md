@@ -52,6 +52,12 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [PyCon CI 2027](https://pycon.ci/)
     > Date: 22nd-23rd January, 2027 || Mode: In-person || Location: Abidjan, Côte d'Ivoire.
 
+- [CHAOSScon Europe 2027](https://www.chaoss.community/chaosscon-2027-eu/)
+    > Date: 28th January, 2027 || Mode: In-person || Location: Brussels, Belgium.
+    
+- [FOSDEM 2027](https://fosdem.org/2027/)
+    > Date: 30th - 31st January, 2027 || Mode: In-person || Location: Brussels, Belgium.
+
   
 </details>
 
@@ -73,7 +79,11 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> March :sparkles: </h2></summary>
   
+- [PyCon SK 2027](https://pycon.sk/)
+    > Date: 12 March – 13 March, 2027 || Mode: Hybrid || Location: FIIT STU, Bratislava, Slovakia.
 
+- [Agentics Day: MCP + Agents Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/)
+    > Date: 15 March, 2027 || Mode: In-Person || Location: Barcelona, Spain.
 
 </details>
 
@@ -173,6 +183,9 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 - [Open Nexus India 2027](https://events.linuxfoundation.org/open-nexus-india/)
     > Date: 9th - 10th September, 2027 || Mode: Pending || Location: Bengaluru, India.
+
+- [DjangoCon US 2027](https://2027.djangocon.us/)
+    > Date: 13th - 17th September, 2027 || Mode: Hybrid || Location: Riverside Convention Center, Riverside, California, USA.
 
 - [AGNTCon + MCPCon Europe 2027](https://events.linuxfoundation.org/agntcon-mcpcon-europe-2027/)
     > Date: 15th - 16th September, 2027 || Mode: In-person || Location: London, England.
