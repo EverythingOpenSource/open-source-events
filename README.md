@@ -88,7 +88,21 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> June :sparkles: </h2></summary>
 
-    
+- [PyCon Italia 2027](https://2027.pycon.it/)
+    > Date: 2nd - 5th June, 2027 || Mode: In-person || Location: Bologna, Italy.
+
+- [T-DOSE 2027](https://www.t-dose.org/)
+    > Date: 5th - 6th June, 2027 || Mode: In-person || Location: Weeffabriek, Geldrop, Netherlands.
+
+- [PG DATA 2027](https://www.postgresql.org/about/event/pg-data-2027-2603/)
+    > Date: 11th - 12th June, 2027 || Mode: In-person || Location: Chicago, Illinois, USA.
+
+- [GopherCon Europe 2027](https://www.gophercon.eu/)
+    > Date: 14th - 17th June, 2027 || Mode: In-person || Location: Umweltforum, Berlin, Germany.
+
+- [PyCon Thailand 2027](https://th.pycon.org/)
+    > Date: 18th - 19th June, 2027 || Mode: In-person || Location: Avani Sukhumvit Bangkok Hotel, Bangkok, Thailand.
+
 </details>
 
 <details open>
