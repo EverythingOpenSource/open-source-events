@@ -132,6 +132,15 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> October :sparkles: </h2></summary>
 
+- [PyTorch Conference 2027](https://events.linuxfoundation.org/pytorch-conference-2027/)
+> Date: October 6th - 7th, 2027 || Mode: In-person || Location: San Jose, Califonia, USA. 
+
+- [Open Source Summit Korea](https://events.linuxfoundation.org/open-source-summit-korea/)
+> Date: October 14th - 15th, 2027 || Mode: In-person || Location: Seoul, Korea
+
+- [All Things Open 2027](https://allthingsopen.org/events/all-things-open-2027)
+> Date: October 17th - 19th, 2027 || Mode: In-person || Location: Raleigh, North Carolina, USA
+
  
   
 </details>
