@@ -52,27 +52,46 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [PyCon CI 2027](https://pycon.ci/)
     > Date: 22nd-23rd January, 2027 || Mode: In-person || Location: Abidjan, Côte d'Ivoire.
 
+- [KCD Panama 2027](https://community2.cncf.io/events/details/cncf-kcd-panama-presents-kcd-panama/)
+    > Date: 22nd January, 2027 || Mode: In-person || Location: Panamá, Panama.
+
 - [CHAOSScon Europe 2027](https://www.chaoss.community/chaosscon-2027-eu/)
     > Date: 28th January, 2027 || Mode: In-person || Location: Brussels, Belgium.
-    
+
 - [FOSDEM 2027](https://fosdem.org/2027/)
     > Date: 30th - 31st January, 2027 || Mode: In-person || Location: Brussels, Belgium.
 
-  
 </details>
 
 <details open>
  <summary><h2> February :sparkles: </h2></summary>
 
+- [OTel Unplugged EU 2027](https://opentelemetry.io/blog/2026/otel-unplugged-fosdem-2027/)
+    > Date: 1st February, 2027 || Mode: In-person || Location: Brussels, Belgium.
+
   - [Quarkus:Dev 2027](https://github.com/quarkusio/quarkus/discussions/57248)
     > Date: 2nd-3rd February, 2027 || Mode: Online || Location: Everywhere.
-  
+
   - [x402 {payload} North America](https://events.linuxfoundation.org/x402-payload-north-america/)
     > Date: 8th-9th February, 2027 || Mode: In-person || Location: San Francisco, CA.
-  
+
   - [PyLadies Rivers In-Person Python Workshop](https://pyladies-rivers.github.io/website/)
     > Date: 12th-13th February, 2027 || Mode: In-person || Location: Port Harcourt, Rivers State, Nigeria.
 
+- [CERN PGDay 2027](https://www.postgresql.org/about/event/cern-pgday-2027-2604/)
+    > Date: 12th February, 2027 || Mode: In-person || Location: Geneva, Switzerland.
+
+- [KCD Pune 2027](https://www.cncf.io/kcds/)
+    > Date: 13th February, 2027 || Mode: In-person || Location: Pune, India.
+
+- [DjangoCon Europe 2027](https://2027.djangocon.eu/)
+    > Date: 17th - 21st February, 2027 || Mode: In-person || Location: Innsbruck, Austria.
+
+- [Open Developers Summit Barcelona 2027](https://news.opensuse.org/2026/07/22/open-dev-summits/)
+    > Date: 18th February, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
+- [KCD Florida 2027](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/)
+    > Date: 19th February, 2027 || Mode: In-person || Location: Miami, FL, USA.
 
 </details>
 
