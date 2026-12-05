@@ -52,6 +52,12 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [PyCon CI 2027](https://pycon.ci/)
     > Date: 22nd-23rd January, 2027 || Mode: In-person || Location: Abidjan, Côte d'Ivoire.
 
+- [CHAOSScon Europe 2027](https://www.chaoss.community/chaosscon-2027-eu/)
+    > Date: 28th January, 2027 || Mode: In-person || Location: Brussels, Belgium.
+    
+- [FOSDEM 2027](https://fosdem.org/2027/)
+    > Date: 30th - 31st January, 2027 || Mode: In-person || Location: Brussels, Belgium.
+
   
 </details>
 
