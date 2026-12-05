@@ -159,7 +159,18 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 <details open>
  <summary><h2> September :sparkles: </h2></summary>
-  
+
+- [AGNTCon + MCPCon Europe 2027](https://events.linuxfoundation.org/agntcon-mcpcon-europe-2027/)
+    > Date: 15th - 16th September, 2027 || Mode: In-person || Location: London, England.
+
+- [Open Source Summit Europe 2027](https://events.linuxfoundation.org/open-source-summit-europe-2027/)
+    > Date: 20th - 22nd September, 2027 || Mode: In-person || Location: Glasgow, Scotland.
+
+- [Embedded Open Source Summit Europe](https://events.linuxfoundation.org/embedded-open-source-summit-europe/)
+    > Date: 20th - 22nd September, 2027 || Mode: In-person || Location: Glasgow, Scotland.
+
+- [LF Energy Summit Europe 2027](https://events.linuxfoundation.org/lfenergysummit-europe-2027/)
+    > Date: 29th - 30th September, 2027 || Mode: In-person || Location: Amsterdam, Netherlands.
 
 </details>
 
