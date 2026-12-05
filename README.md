@@ -160,8 +160,20 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> September :sparkles: </h2></summary>
 
+- [FrOSCon](https://froscon.org/en/)
+    > Date: 4th - 5th September, 2027 || Mode: Pending || Location: Hochschule Bonn-Rhein-Sieg, Sankt Augustin, Germany.
+
+- [Open Source Hardware Conference (OSHOP) 2027](https://www.oshop-network.de/konferenz-2026/)
+    > Date: 8th - 9th September, 2027 || Mode: Pending || Location: Pending.
+
+- [Open Nexus India 2027](https://events.linuxfoundation.org/open-nexus-india/)
+    > Date: 9th - 10th September, 2027 || Mode: Pending || Location: Bengaluru, India.
+
 - [AGNTCon + MCPCon Europe 2027](https://events.linuxfoundation.org/agntcon-mcpcon-europe-2027/)
     > Date: 15th - 16th September, 2027 || Mode: In-person || Location: London, England.
+
+- [CppCon 2027](https://cppcon.org/)
+    > Date: 18th - 24th September, 2027 || Mode: Pending || Location: Aurora, Colorado, USA.
 
 - [Open Source Summit Europe 2027](https://events.linuxfoundation.org/open-source-summit-europe-2027/)
     > Date: 20th - 22nd September, 2027 || Mode: In-person || Location: Glasgow, Scotland.
