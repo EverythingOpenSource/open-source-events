@@ -57,7 +57,15 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 <details open>
  <summary><h2> February :sparkles: </h2></summary>
+
+  - [Quarkus:Dev 2027](https://github.com/quarkusio/quarkus/discussions/57248)
+    > Date: 2nd-3rd February, 2027 || Mode: Online || Location: Everywhere.
   
+  - [x402 {payload} North America](https://events.linuxfoundation.org/x402-payload-north-america/)
+    > Date: 8th-9th February, 2027 || Mode: In-person || Location: San Francisco, CA.
+  
+  - [PyLadies Rivers In-Person Python Workshop](https://pyladies-rivers.github.io/website/)
+    > Date: 12th-13th February, 2027 || Mode: In-person || Location: Port Harcourt, Rivers State, Nigeria.
 
 
 </details>
