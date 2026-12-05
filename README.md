@@ -197,8 +197,18 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 <details open>
  <summary><h2> November :sparkles: </h2></summary>
-  
 
+- [AGNTSummit New York City 2027](https://events.linuxfoundation.org/agntsummit-new-york-city/)
+    > Date: 1st - 2nd November, 2027 || Mode: In-person || Location: New York, NY, USA.
+
+- [Nerdearla España 2027](https://nerdearla.com/en/sp/)
+    > Date: 3rd - 5th November, 2027 || Mode: In-person || Location: La Nave, Madrid, Spain.
+
+- [KubeCon + CloudNativeCon North America 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027/)
+    > Date: 8th - 11th November, 2027 || Mode: In-person || Location: New Orleans, LA, USA.
+
+- [AGNTSummit Nairobi 2027](https://events.linuxfoundation.org/agntsummit-nairobi/)
+    > Date: 17th - 18th November, 2027 || Mode: In-person || Location: Nairobi, Kenya.
 
 </details>
 
