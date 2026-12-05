@@ -98,8 +98,21 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> May :sparkles: </h2></summary>
 
+- [Write the Docs Portland 2027](https://www.writethedocs.org/conf/portland/2027/)
+    > Date: 2nd - 4th May, 2027 || Mode: In-person || Location: Revolution Hall, Portland, Oregon, USA.
 
- 
+- [PyCon US 2027](https://us.pycon.org/2027/)
+    > Date: 12th - 18th May, 2027 || Mode: In-person || Location: Long Beach Convention and Entertainment Center, Long Beach, California, USA.
+
+- [Open Source Summit North America 2027](https://events.linuxfoundation.org/open-source-summit-north-america/)
+    > Date: 17th - 19th May, 2027 || Mode: In-person || Location: Vancouver, British Columbia, Canada.
+
+- [RustWeek 2027](https://2027.rustweek.org/)
+    > Date: 24th - 29th May, 2027 || Mode: In-person || Location: Utrecht, Netherlands.
+
+- [WordCamp Europe 2027](https://europe.wordcamp.org/2027/)
+    > Date: 27th - 29th May, 2027 || Mode: In-person || Location: FYCMA, Málaga, Spain.
+
 </details>
 
 <details open>
