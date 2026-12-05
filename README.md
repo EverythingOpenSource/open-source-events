@@ -81,6 +81,7 @@ The calendar is automatically updated daily, ensuring you always have the latest
  <summary><h2> April :sparkles: </h2></summary>
 
 - [Southern California Linux Expo - SCaLE 24x](https://www.socallinuxexpo.org/)
+<<<<<<< HEAD
     > Date: 1st - 4th April, 2027 || Mode: In-person || Location: Pasadena, California, USA.
 
 - [WordCamp Asia 2027](https://asia.wordcamp.org/2027/)
@@ -105,6 +106,12 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 - [LinuxFest Northwest 2027](https://www.linuxfestnorthwest.org/)
     > Date: 23rd - 25th April, 2027 || Mode: In-person || Location: Bellingham, Washington, USA.
+=======
+    > Date: 1st-4th April, 2027 || Mode: In-person || Location: Pasadena, CA, USA.
+
+- [foss-north 2027](https://foss-north.se/2027/)
+    > Date: April 19-20, 2027 || Mode: In-person || Location: Gothenburg, Sweden
+>>>>>>> 5af0db6 (undo changes to other months)
 
 </details>
 
