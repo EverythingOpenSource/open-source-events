@@ -146,7 +146,8 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> July :sparkles: </h2></summary>
 
-
+- [United Nations Open Source Week 2027](https://www.unesco.org/en/event/united-nations-open-source-week-2027-0)
+    > Date: 8 July 2027 || Mode: Hybrid || Location: UNESCO Headquarters, Paris, France
 
 </details>
 
