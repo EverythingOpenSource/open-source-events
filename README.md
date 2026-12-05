@@ -67,6 +67,14 @@ The calendar is automatically updated daily, ensuring you always have the latest
   - [PyLadies Rivers In-Person Python Workshop](https://pyladies-rivers.github.io/website/)
     > Date: 12th-13th February, 2027 || Mode: In-person || Location: Port Harcourt, Rivers State, Nigeria.
 
+  - [Alpes Open Source Software​](https://dev.events/conferences/alp-oss-2027-pyey8pkv)
+    > Date: 27th February, 2027 || Mode: In-person || Location: Echirolles, France, Europe.
+
+  - [Hamburg Python Pizza](https://hamburg.python.pizza/)
+    > Date: 27th February, 2027 || Mode: Hybrid || Location: Hamburg, Germany, and Online.
+
+  - [Python Barcamp Karlsruhe](https://barcamps.eu/pythonbarcamp-karlsruhe-2027/)
+    > Date: 27th-28th February, 2027 || Mode: In-person || Location: Karlsruhe, Germany.
 
 </details>
 
