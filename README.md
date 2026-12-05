@@ -48,6 +48,22 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 <details open>
  <summary><h2> January :sparkles: </h2></summary>
+ - [MangaloreFOSS 2.0](https://fossunited.org/c/mangalore/mangalorefoss)
+
+  > Date: 16th–17th January, 2027 || Mode: In-person || Location: Mangalore, India.
+
+- [Everything Open 2027](https://2027.everythingopen.au/)
+
+  > Date: 20th–22nd January, 2027 || Mode: In-person || Location: Brisbane, Australia.
+
+- [FOSDEM PGDay 2027](https://fosdem.org/2027/)
+
+  > Date: 28th–29th January, 2027 || Mode: In-person || Location: Brussels, Belgium.
+
+- [FOSDEM 2027](https://fosdem.org/2027/)
+
+  > Date: 30th–31st January, 2027 || Mode: In-person || Location: Brussels, Belgium.
+
 
 - [PyCon CI 2027](https://pycon.ci/)
     > Date: 22nd-23rd January, 2027 || Mode: In-person || Location: Abidjan, Côte d'Ivoire.
@@ -63,8 +79,7 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 <details open>
  <summary><h2> February :sparkles: </h2></summary>
-
-  - [Quarkus:Dev 2027](https://github.com/quarkusio/quarkus/discussions/57248)
+   - [Quarkus:Dev 2027](https://github.com/quarkusio/quarkus/discussions/57248)
     > Date: 2nd-3rd February, 2027 || Mode: Online || Location: Everywhere.
   
   - [x402 {payload} North America](https://events.linuxfoundation.org/x402-payload-north-america/)
@@ -72,15 +87,53 @@ The calendar is automatically updated daily, ensuring you always have the latest
   
   - [PyLadies Rivers In-Person Python Workshop](https://pyladies-rivers.github.io/website/)
     > Date: 12th-13th February, 2027 || Mode: In-person || Location: Port Harcourt, Rivers State, Nigeria.
+  - [PyLadies Rivers In-Person Python Workshop](https://www.python.org/events/)
+
+  > Date: 12th–13th February, 2027 || Mode: In-person || Location: Port Harcourt, Nigeria.
+
+- [GopherCon South Africa 2027](https://gopherconf.co.za/)
+
+  > Date: 17th–18th February, 2027 || Mode: In-person || Location: Centurion, South Africa.
+
+- [DevConf.IN 2027](https://devconf.info/in/)
+
+  > Date: 26th–27th February, 2027 || Mode: In-person || Location: Pune, India.
+
+- [PyCon Namibia 2027](https://na.pycon.org/2027/)
+
+  > Date: 26th February–4th March, 2027 || Mode: In-person || Location: Windhoek, Namibia.
+
 
 
 </details>
 
 <details open>
  <summary><h2> March :sparkles: </h2></summary>
+ - [FOSS Backstage 2027](https://foss-backstage.de/)
+
+  > Date: 2nd–3rd March, 2027 || Mode: Hybrid (In-person and Online) || Location: Berlin, Germany.
+
+- [FOSSASIA Summit 2027](https://summit.fossasia.org/)
+
+  > Date: 7th–9th March, 2027 || Mode: In-person || Location: Bangkok, Thailand.
+
+- [Open Source Infrastructure for Generative AI – Zambia](https://opensourceafrica.org/events/)
+
+  > Date: 1st–5th March, 2027 || Mode: In-person || Location: Livingstone, Zambia.
+
+- [Open Source Summit Africa 2027](https://opensourceafrica.org/events/)
+
+  > Date: 10th–12th March, 2027 || Mode: In-person || Location: Lusaka, Zambia.
+
+- [PyCon Slovakia 2027](https://www.pycon.sk/)
+
+  > Date: 12th–13th March, 2027 || Mode: In-person || Location: Bratislava, Slovakia.
+
+- [KubeCon + CloudNativeCon Europe 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/)
+
+  > Date: 15th–18th March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
   
-
-
 </details>
 
 <details open>
