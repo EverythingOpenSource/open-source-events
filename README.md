@@ -56,10 +56,6 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
   > Date: 20th–22nd January, 2027 || Mode: In-person || Location: Brisbane, Australia.
 
-- [PyCon Côte d'Ivoire 2027](https://www.python.org/events/python-events/2252/)
-
-  > Date: 22nd–23rd January, 2027 || Mode: In-person || Location: Abidjan, Côte d'Ivoire.
-
 - [FOSDEM PGDay 2027](https://fosdem.org/2027/)
 
   > Date: 28th–29th January, 2027 || Mode: In-person || Location: Brussels, Belgium.
