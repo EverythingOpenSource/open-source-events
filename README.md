@@ -71,6 +71,15 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [Agentics Day: MCP + Agents Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/)
     > Date: 15 March, 2027 || Mode: In-Person || Location: Barcelona, Spain.
 
+- [ArgoCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
+- [BackstageCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/backstagecon/)
+    > Date: 15 March, 2027 || Mode: In-person || Location:  Barcelona, Spain.
+
+- [Buildpacks Summit Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/buildpacks-summit/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
 </details>
 
 <details open>
