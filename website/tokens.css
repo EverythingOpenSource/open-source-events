@@ -9,13 +9,14 @@
   --color-error: oklch(72% 0.15 27); --color-success: oklch(76% 0.13 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(12.5% 0.012 150); --color-paper-2: oklch(16% 0.016 150); --color-paper-3: oklch(20.5% 0.022 150);
-  --color-ink: oklch(94% 0.03 140); --color-ink-2: oklch(82% 0.05 142); --color-muted: oklch(64% 0.06 145);
-  --color-rule: oklch(27% 0.028 148); --color-rule-2: oklch(38% 0.045 146);
-  --color-accent: oklch(87% 0.2 142); --color-accent-ink: oklch(14% 0.02 150); --color-focus: oklch(87% 0.2 142);
-  --color-accent-wash: oklch(23% 0.06 145);
-  --glyph-0: oklch(30% 0.06 146); --glyph-1: oklch(38% 0.08 145); --glyph-2: oklch(47% 0.11 144); --glyph-3: oklch(57% 0.14 143);
-  --glyph-4: oklch(67% 0.17 142); --glyph-5: oklch(77% 0.19 142); --glyph-6: oklch(86% 0.2 141); --glyph-7: oklch(94% 0.12 138);
+  /* Palette from the Everything Open Source logo: orange #EB6849, rust #7A3C30, near-black #131419 */
+  --color-paper: oklch(19.2% 0.01 276); --color-paper-2: oklch(22.5% 0.011 276); --color-paper-3: oklch(27% 0.013 276);
+  --color-ink: oklch(95% 0.006 60); --color-ink-2: oklch(84% 0.01 60); --color-muted: oklch(70% 0.012 276);
+  --color-rule: oklch(32% 0.012 276); --color-rule-2: oklch(44% 0.014 276);
+  --color-accent: oklch(67.3% 0.169 35); --color-accent-ink: oklch(19.2% 0.01 276); --color-focus: oklch(67.3% 0.169 35);
+  --color-accent-wash: oklch(43.3% 0.089 32);
+  --glyph-0: oklch(30% 0.05 32); --glyph-1: oklch(37% 0.07 32); --glyph-2: oklch(43.3% 0.089 32); --glyph-3: oklch(50% 0.11 33);
+  --glyph-4: oklch(57% 0.13 34); --glyph-5: oklch(62% 0.15 34); --glyph-6: oklch(67.3% 0.169 35); --glyph-7: oklch(80% 0.11 40);
   --font-display: "Martian Mono", ui-monospace, monospace; --font-body: var(--font-display); --font-outlier: var(--font-display);
   --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --shadow-card: none;
   --tracking-display: -0.02em; --display-weight: 500; --stretch-display: 112.5%; --stretch-body: 87.5%;
