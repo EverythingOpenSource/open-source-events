@@ -176,9 +176,6 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [FOSINT-SI 2027 (Foundations of Open Source Intelligence & Security Informatics)](https://fosint-si.github.io/)
     > Date: 23rd - 26th August, 2027 || Mode: In-person || Location: Athens, Greece.
 
-- [ETHGlobal Tokyo 2027](https://ethglobal.com/events/tokyo2027)
-    > Date: 23rd - 25th August, 2027 || Mode: In-person || Location: Tokyo, Japan.
-
 </details>
 
 <details open>
@@ -231,4 +228,3 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 
 </details>
-
