@@ -244,6 +244,9 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [Open Source Summit Japan 2027](https://events.linuxfoundation.org/open-source-summit-japan-2027/)
     > Date: 6th - 8th December, 2027 || Mode: In-person || Location: Tokyo, Japan.
 
+- [Embedded Open Source Summit](https://events.linuxfoundation.org/embedded-open-source-summit-japan/)
+    > Date: 6th - 8th December, 2027 || MOde: In-person || Location: Tokyo, Japan
+
 - [Open Compliance Summit 2027](https://events.linuxfoundation.org/open-compliance-summit-2027/)
     > Date: 9th - 10th December, 2027 || Mode: In-person || Location: Tokyo, Japan.
 
