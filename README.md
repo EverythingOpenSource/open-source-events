@@ -67,6 +67,11 @@ The calendar is automatically updated daily, ensuring you always have the latest
   - [PyLadies Rivers In-Person Python Workshop](https://pyladies-rivers.github.io/website/)
     > Date: 12th-13th February, 2027 || Mode: In-person || Location: Port Harcourt, Rivers State, Nigeria.
 
+  - [Open Source Forum](https://events.linuxfoundation.org/aswf-open-source-forum/)
+    > Date: 18th February, 2027 || Mode: In-person || Los Angeles, ca.
+
+  - [The Linux Foundation Member Summit](https://events.linuxfoundation.org/lf-member-summit/)
+    > Date: 22nd-23rd February, 2027 || Mode: In-person || Location: Half Moon Bay, California.
 
 </details>
 
