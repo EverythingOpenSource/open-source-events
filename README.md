@@ -128,17 +128,38 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [Write the Docs Portland 2027](https://www.writethedocs.org/conf/portland/2027/)
     > Date: 2nd - 4th May, 2027 || Mode: In-person || Location: Revolution Hall, Portland, Oregon, USA.
 
+- [PGConf.dev 2027](https://www.postgresql.org/about/event/pgconfdev-2027-the-postgresql-developer-conference-2614/)
+    > Date: 11th - 14th May, 2027 || Mode: In-person || Location: Montreal, QC, Canada.
+
 - [PyCon US 2027](https://us.pycon.org/2027/)
     > Date: 12th - 18th May, 2027 || Mode: In-person || Location: Long Beach Convention and Entertainment Center, Long Beach, California, USA.
 
 - [Open Source Summit North America 2027](https://events.linuxfoundation.org/open-source-summit-north-america/)
     > Date: 17th - 19th May, 2027 || Mode: In-person || Location: Vancouver, British Columbia, Canada.
 
+- [Embedded Open Source Summit North America 2027](https://events.linuxfoundation.org/embedded-open-source-summit-north-america/)
+    > Date: 17th - 19th May, 2027 || Mode: In-person || Location: Vancouver, BC, Canada.
+
+- [KCD Helsinki 2027](https://www.cncf.io/kcds/)
+    > Date: 19th May, 2027 || Mode: In-person || Location: Helsinki, Finland.
+
 - [RustWeek 2027](https://2027.rustweek.org/)
     > Date: 24th - 29th May, 2027 || Mode: In-person || Location: Utrecht, Netherlands.
 
+- [OW2con'27](https://pretalx.com/ow2con-2027/)
+    > Date: 25th - 26th May, 2027 || Mode: In-person || Location: TBA.
+
+- [Drupal Developer Days Valencia 2027](https://valencia2027.drupaldays.org/)
+    > Date: 25th - 29th May, 2027 || Mode: In-person || Location: Las Naves, Valencia, Spain.
+
 - [WordCamp Europe 2027](https://europe.wordcamp.org/2027/)
     > Date: 27th - 29th May, 2027 || Mode: In-person || Location: FYCMA, Málaga, Spain.
+
+- [KCD Czech & Slovak 2027](https://www.cncf.io/kcds/)
+    > Date: 28th May, 2027 || Mode: In-person || Location: Czechia/Slovakia (city TBA).
+
+- [KCD Vancouver 2027](https://www.cncf.io/kcds/)
+    > Date: 29th May, 2027 || Mode: In-person || Location: Vancouver, BC, Canada.
 
 </details>
 
@@ -157,8 +178,14 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [GopherCon Europe 2027](https://www.gophercon.eu/)
     > Date: 14th - 17th June, 2027 || Mode: In-person || Location: Umweltforum, Berlin, Germany.
 
+- [KCD San Francisco Bay Area 2027](https://www.cncf.io/kcds/)
+    > Date: 15th June, 2027 || Mode: In-person || Location: San Francisco Bay Area, CA, USA.
+
 - [PyCon Thailand 2027](https://th.pycon.org/)
     > Date: 18th - 19th June, 2027 || Mode: In-person || Location: Avani Sukhumvit Bangkok Hotel, Bangkok, Thailand.
+
+- [KCD New York 2027](https://www.cncf.io/kcds/)
+    > Date: 25th June, 2027 || Mode: In-person || Location: New York, NY, USA.
 
 </details>
 
