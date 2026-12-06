@@ -1,0 +1,66 @@
+# Builds website/events.json from the markdown event lists and publishes the
+# website/ folder to GitHub Pages. Runs whenever an event list changes on main,
+# so a merged event PR shows up on the site within a few minutes.
+#
+# One-time setup: repo Settings → Pages → Build and deployment → Source: "GitHub Actions".
+
+name: Website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "*events.md"
+      - "website/**"
+      - "scripts/build-events-json.mjs"
+      - ".github/workflows/website.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - "*events.md"
+      - "website/**"
+      - "scripts/build-events-json.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # On pull requests this doubles as a check that the new entry parses;
+      # --check prints any event whose date could not be read.
+      - name: Build events.json
+        run: node scripts/build-events-json.mjs --check
+
+      - name: Upload site
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: website
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
