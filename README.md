@@ -81,7 +81,7 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [CERN PGDay 2027](https://www.postgresql.org/about/event/cern-pgday-2027-2604/)
     > Date: 12th February, 2027 || Mode: In-person || Location: Geneva, Switzerland.
 
-- [KCD Pune 2027](https://www.cncf.io/kcds/)
+- [KCD Pune 2027](https://kcdpune.com/)
     > Date: 13th February, 2027 || Mode: In-person || Location: Pune, India.
 
 - [DjangoCon Europe 2027](https://2027.djangocon.eu/)
