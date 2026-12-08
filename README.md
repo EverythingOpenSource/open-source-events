@@ -131,7 +131,7 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [Embedded Open Source Summit North America 2027](https://events.linuxfoundation.org/embedded-open-source-summit-north-america/)
     > Date: 17th - 19th May, 2027 || Mode: In-person || Location: Vancouver, BC, Canada.
 
-- [KCD Helsinki 2027](https://www.cncf.io/kcds/)
+- [KCD Helsinki 2027](https://cloudnativefinland.org/kcd-helsinki-2027/)
     > Date: 19th May, 2027 || Mode: In-person || Location: Helsinki, Finland.
 
 - [RustWeek 2027](https://2027.rustweek.org/)
@@ -146,7 +146,7 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [WordCamp Europe 2027](https://europe.wordcamp.org/2027/)
     > Date: 27th - 29th May, 2027 || Mode: In-person || Location: FYCMA, Málaga, Spain.
 
-- [KCD Czech & Slovak 2027](https://www.cncf.io/kcds/)
+- [KCD Czech & Slovak 2027](https://community.cncf.io/kcd-czech-slovak/)
     > Date: 28th May, 2027 || Mode: In-person || Location: Czechia/Slovakia (city TBA).
 
 - [KCD Vancouver 2027](https://www.cncf.io/kcds/)
@@ -169,13 +169,13 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [GopherCon Europe 2027](https://www.gophercon.eu/)
     > Date: 14th - 17th June, 2027 || Mode: In-person || Location: Umweltforum, Berlin, Germany.
 
-- [KCD San Francisco Bay Area 2027](https://www.cncf.io/kcds/)
+- [KCD San Francisco Bay Area 2027](https://kcdsfbayarea.com/)
     > Date: 15th June, 2027 || Mode: In-person || Location: San Francisco Bay Area, CA, USA.
 
 - [PyCon Thailand 2027](https://th.pycon.org/)
     > Date: 18th - 19th June, 2027 || Mode: In-person || Location: Avani Sukhumvit Bangkok Hotel, Bangkok, Thailand.
 
-- [KCD New York 2027](https://www.cncf.io/kcds/)
+- [KCD New York 2027](https://kcdnewyork.com/)
     > Date: 25th June, 2027 || Mode: In-person || Location: New York, NY, USA.
 
 </details>
