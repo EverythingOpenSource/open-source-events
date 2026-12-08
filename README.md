@@ -126,7 +126,7 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [PyTexas 2027](https://pytexas.org/2027)
     > Date: 16th - 18th April, 2027 || Mode: In-person || Location: Austin Central Library, Austin, Texas, USA.
 
-- [KCD Hyderabad 2027](https://www.cncf.io/kcds/)
+- [KCD Hyderabad 2027](https://kcdhyd.in/)
     > Date: 17th April, 2027 || Mode: In-person || Location: Hyderabad, India.
 
 - [foss-north 2027](https://foss-north.se/2027/)
