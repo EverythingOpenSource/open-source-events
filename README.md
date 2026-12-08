@@ -102,17 +102,41 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [Southern California Linux Expo - SCaLE 24x](https://www.socallinuxexpo.org/)
     > Date: 1st - 4th April, 2027 || Mode: In-person || Location: Pasadena, California, USA.
 
+- [OpenSearchCon Europe 2027](https://events.linuxfoundation.org/opensearchcon-europe/)
+    > Date: 7th - 8th April, 2027 || Mode: In-person || Location: Berlin, Germany.
+
+- [Keycloak DevDay 2027](https://www.keycloak.org/2026/06/keycloak-devday-2027-save-the-date)
+    > Date: 8th - 9th April, 2027 || Mode: In-person || Location: Darmstadt, Germany.
+
+- [PyTorch Conference Europe 2027](https://events.linuxfoundation.org/pytorch-conference-europe/)
+    > Date: 8th - 9th April, 2027 || Mode: In-person || Location: Amsterdam, Netherlands.
+
 - [WordCamp Asia 2027](https://asia.wordcamp.org/2027/)
     > Date: 9th - 11th April, 2027 || Mode: In-person || Location: Penang Waterfront Convention Centre, Penang, Malaysia.
 
 - [PyCon Austria 2027](https://pycon.at/)
     > Date: 11th - 12th April, 2027 || Mode: In-person || Location: Eisenstadt, Austria.
 
+- [HPSF Conference 2027](https://events.linuxfoundation.org/hpsf-conference/)
+    > Date: 12th - 16th April, 2027 || Mode: In-person || Location: Montreal, QC, Canada.
+
 - [Open Community Experience (OCX) 2027](https://www.ocxconf.org/)
     > Date: 13th - 15th April, 2027 || Mode: In-person || Location: Tour & Taxis, Brussels, Belgium.
 
+- [KCD Washington DC 2027](https://community2.cncf.io/events/details/cncf-kcd-washington-dc-presents-kcd-washington-dc-1/)
+    > Date: 13th April, 2027 || Mode: In-person || Location: Washington, D.C., USA.
+
+- [PostgreSQL Conference Germany 2027](https://www.postgresql.org/about/event/postgresql-conference-germany-2027-2616/)
+    > Date: 13th - 14th April, 2027 || Mode: In-person || Location: Haus der Technik, Essen, Germany.
+
+- [Open Developers Summit Dallas 2027](https://news.opensuse.org/2026/07/22/open-dev-summits/)
+    > Date: 14th April, 2027 || Mode: In-person || Location: Dallas, TX, USA.
+
 - [PyTexas 2027](https://pytexas.org/2027)
     > Date: 16th - 18th April, 2027 || Mode: In-person || Location: Austin Central Library, Austin, Texas, USA.
+
+- [KCD Hyderabad 2027](https://kcdhyd.in/)
+    > Date: 17th April, 2027 || Mode: In-person || Location: Hyderabad, India.
 
 - [foss-north 2027](https://foss-north.se/2027/)
     > Date: 19th - 20th April, 2027 || Mode: In-person || Location: Gothenburg, Sweden.
