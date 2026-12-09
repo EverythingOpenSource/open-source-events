@@ -106,6 +106,21 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [KeyCloakCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/keycloakcon/)
     > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
 
+- [Kubernetes on Edge Day Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/kubernetes-on-edge-day/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
+- [NeoCloudCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/neocloudcon/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
+- [Observability Day Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
+- [Open Source SecurityCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-source-securitycon/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
+- [Open Sovereign AI + Cloud Day Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-sovereign-ai-cloud-day/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
 </details>
 
 <details open>
