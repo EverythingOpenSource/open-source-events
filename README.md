@@ -1,6 +1,6 @@
 # <p align="center"> Open Source Events to attend in 2027 :sparkles: </p>
 
-This is a collection of Open Source events or conferences to look out for in 2026.
+This is a collection of Open Source events or conferences to look out for in 2027.
 
 How can you make the best out of these events or conferences?
 
