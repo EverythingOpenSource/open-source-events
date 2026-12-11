@@ -1,6 +1,6 @@
 # <p align="center"> Open Source Events to attend in 2027 :sparkles: </p>
 
-This is a collection of Open Source events or conferences to look out for in 2026.
+This is a collection of Open Source events or conferences to look out for in 2027.
 
 How can you make the best out of these events or conferences?
 
@@ -172,6 +172,9 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 <details open>
  <summary><h2> August :sparkles: </h2></summary>
+
+- [FOSSY 2027](https://sfconservancy.org/fossy/)
+    > Date: 5th - 8th August, 2027 || Mode: In-person || Location: University of British Columbia, Vancouver, British Columbia, Canada.
 
 - [JuliaCon Global 2027](https://juliacon.org/2027/)
     > Date: 9th - 14th August, 2027 || Mode: In-person || Location: Tallinn University of Technology, Tallinn, Estonia.
