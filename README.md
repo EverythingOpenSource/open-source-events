@@ -85,6 +85,15 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [Agentics Day: MCP + Agents Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/)
     > Date: 15 March, 2027 || Mode: In-Person || Location: Barcelona, Spain.
 
+- [ArgoCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
+- [BackstageCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/backstagecon/)
+    > Date: 15 March, 2027 || Mode: In-person || Location:  Barcelona, Spain.
+
+- [Buildpacks Summit Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/buildpacks-summit/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
 </details>
 
 <details open>
@@ -168,7 +177,11 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> August :sparkles: </h2></summary>
 
+- [JuliaCon Global 2027](https://juliacon.org/2027/)
+    > Date: 9th - 14th August, 2027 || Mode: In-person || Location: Tallinn University of Technology, Tallinn, Estonia.
 
+- [KubeCon + CloudNativeCon Japan 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/)
+    > Date: 25th - 26th August, 2027 || Mode: In-person || Location: Yokohama, Japan.
 
 </details>
 
@@ -177,6 +190,12 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 - [FrOSCon](https://froscon.org/en/)
     > Date: 4th - 5th September, 2027 || Mode: Pending || Location: Hochschule Bonn-Rhein-Sieg, Sankt Augustin, Germany.
+
+- [DebConf27](https://wiki.debian.org/DebConf/27)
+    > Date: 5th - 11th September, 2027 || Mode: In-person || Location: Asahikawa, Japan.
+
+- [RustConf 2027](https://rustconf.com/)
+    > Date: 7th - 10th September, 2027 || Mode: Hybrid || Location: Vancouver, BC, Canada & Online.
 
 - [Open Source Hardware Conference (OSHOP) 2027](https://www.oshop-network.de/konferenz-2026/)
     > Date: 8th - 9th September, 2027 || Mode: Pending || Location: Pending.
@@ -189,6 +208,9 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 - [AGNTCon + MCPCon Europe 2027](https://events.linuxfoundation.org/agntcon-mcpcon-europe-2027/)
     > Date: 15th - 16th September, 2027 || Mode: In-person || Location: London, England.
+
+- [Texas Linux Fest 2027](https://www.texaslinuxfest.org/)
+    > Date: 17th - 18th September, 2027 || Mode: In-person || Location: Texas, USA (venue TBA).
 
 - [CppCon 2027](https://cppcon.org/)
     > Date: 18th - 24th September, 2027 || Mode: Pending || Location: Aurora, Colorado, USA.
@@ -247,6 +269,9 @@ The calendar is automatically updated daily, ensuring you always have the latest
 
 - [Open Source Summit Japan 2027](https://events.linuxfoundation.org/open-source-summit-japan-2027/)
     > Date: 6th - 8th December, 2027 || Mode: In-person || Location: Tokyo, Japan.
+
+- [Embedded Open Source Summit](https://events.linuxfoundation.org/embedded-open-source-summit-japan/)
+    > Date: 6th - 8th December, 2027 || MOde: In-person || Location: Tokyo, Japan
 
 - [Open Compliance Summit 2027](https://events.linuxfoundation.org/open-compliance-summit-2027/)
     > Date: 9th - 10th December, 2027 || Mode: In-person || Location: Tokyo, Japan.
