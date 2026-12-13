@@ -169,7 +169,7 @@ The calendar is automatically updated daily, ensuring you always have the latest
     > Date: 8 July 2027 || Mode: Hybrid || Location: UNESCO Headquarters, Paris, France
 
 - [ Bioinformatics Open Source Conference 2027 (BOSC)](https://www.open-bio.org/events/bosc-2027)
-    > Date: July 2027 || Mode: Pending || Location: Pending
+    > Date: July 2027 || Mode: Hybrid || Location: Copenhagen, Denmark
 
     
 </details>
