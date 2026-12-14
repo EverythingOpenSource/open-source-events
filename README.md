@@ -52,12 +52,26 @@ The calendar is automatically updated daily, ensuring you always have the latest
 - [PyCon CI 2027](https://pycon.ci/)
     > Date: 22nd-23rd January, 2027 || Mode: In-person || Location: Abidjan, Côte d'Ivoire.
 
+- [CHAOSScon Europe 2027](https://www.chaoss.community/chaosscon-2027-eu/)
+    > Date: 28th January, 2027 || Mode: In-person || Location: Brussels, Belgium.
+    
+- [FOSDEM 2027](https://fosdem.org/2027/)
+    > Date: 30th - 31st January, 2027 || Mode: In-person || Location: Brussels, Belgium.
+
   
 </details>
 
 <details open>
  <summary><h2> February :sparkles: </h2></summary>
+
+  - [Quarkus:Dev 2027](https://github.com/quarkusio/quarkus/discussions/57248)
+    > Date: 2nd-3rd February, 2027 || Mode: Online || Location: Everywhere.
   
+  - [x402 {payload} North America](https://events.linuxfoundation.org/x402-payload-north-america/)
+    > Date: 8th-9th February, 2027 || Mode: In-person || Location: San Francisco, CA.
+  
+  - [PyLadies Rivers In-Person Python Workshop](https://pyladies-rivers.github.io/website/)
+    > Date: 12th-13th February, 2027 || Mode: In-person || Location: Port Harcourt, Rivers State, Nigeria.
 
 
 </details>
@@ -65,7 +79,20 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> March :sparkles: </h2></summary>
   
+- [PyCon SK 2027](https://pycon.sk/)
+    > Date: 12 March – 13 March, 2027 || Mode: Hybrid || Location: FIIT STU, Bratislava, Slovakia.
 
+- [Agentics Day: MCP + Agents Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/)
+    > Date: 15 March, 2027 || Mode: In-Person || Location: Barcelona, Spain.
+
+- [ArgoCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
+
+- [BackstageCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/backstagecon/)
+    > Date: 15 March, 2027 || Mode: In-person || Location:  Barcelona, Spain.
+
+- [Buildpacks Summit Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/buildpacks-summit/)
+    > Date: 15 March, 2027 || Mode: In-person || Location: Barcelona, Spain.
 
 </details>
 
@@ -98,33 +125,100 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> May :sparkles: </h2></summary>
 
+- [Write the Docs Portland 2027](https://www.writethedocs.org/conf/portland/2027/)
+    > Date: 2nd - 4th May, 2027 || Mode: In-person || Location: Revolution Hall, Portland, Oregon, USA.
 
- 
+- [PyCon US 2027](https://us.pycon.org/2027/)
+    > Date: 12th - 18th May, 2027 || Mode: In-person || Location: Long Beach Convention and Entertainment Center, Long Beach, California, USA.
+
+- [Open Source Summit North America 2027](https://events.linuxfoundation.org/open-source-summit-north-america/)
+    > Date: 17th - 19th May, 2027 || Mode: In-person || Location: Vancouver, British Columbia, Canada.
+
+- [RustWeek 2027](https://2027.rustweek.org/)
+    > Date: 24th - 29th May, 2027 || Mode: In-person || Location: Utrecht, Netherlands.
+
+- [WordCamp Europe 2027](https://europe.wordcamp.org/2027/)
+    > Date: 27th - 29th May, 2027 || Mode: In-person || Location: FYCMA, Málaga, Spain.
+
 </details>
 
 <details open>
  <summary><h2> June :sparkles: </h2></summary>
 
-    
+- [PyCon Italia 2027](https://2027.pycon.it/)
+    > Date: 2nd - 5th June, 2027 || Mode: In-person || Location: Bologna, Italy.
+
+- [T-DOSE 2027](https://www.t-dose.org/)
+    > Date: 5th - 6th June, 2027 || Mode: In-person || Location: Weeffabriek, Geldrop, Netherlands.
+
+- [PG DATA 2027](https://www.postgresql.org/about/event/pg-data-2027-2603/)
+    > Date: 11th - 12th June, 2027 || Mode: In-person || Location: Chicago, Illinois, USA.
+
+- [GopherCon Europe 2027](https://www.gophercon.eu/)
+    > Date: 14th - 17th June, 2027 || Mode: In-person || Location: Umweltforum, Berlin, Germany.
+
+- [PyCon Thailand 2027](https://th.pycon.org/)
+    > Date: 18th - 19th June, 2027 || Mode: In-person || Location: Avani Sukhumvit Bangkok Hotel, Bangkok, Thailand.
+
 </details>
 
 <details open>
  <summary><h2> July :sparkles: </h2></summary>
 
-
+- [United Nations Open Source Week 2027](https://www.unesco.org/en/event/united-nations-open-source-week-2027-0)
+    > Date: 8 July 2027 || Mode: Hybrid || Location: UNESCO Headquarters, Paris, France
 
 </details>
 
 <details open>
  <summary><h2> August :sparkles: </h2></summary>
 
+- [JuliaCon Global 2027](https://juliacon.org/2027/)
+    > Date: 9th - 14th August, 2027 || Mode: In-person || Location: Tallinn University of Technology, Tallinn, Estonia.
 
+- [KubeCon + CloudNativeCon Japan 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/)
+    > Date: 25th - 26th August, 2027 || Mode: In-person || Location: Yokohama, Japan.
 
 </details>
 
 <details open>
  <summary><h2> September :sparkles: </h2></summary>
-  
+
+- [FrOSCon](https://froscon.org/en/)
+    > Date: 4th - 5th September, 2027 || Mode: Pending || Location: Hochschule Bonn-Rhein-Sieg, Sankt Augustin, Germany.
+
+- [DebConf27](https://wiki.debian.org/DebConf/27)
+    > Date: 5th - 11th September, 2027 || Mode: In-person || Location: Asahikawa, Japan.
+
+- [RustConf 2027](https://rustconf.com/)
+    > Date: 7th - 10th September, 2027 || Mode: Hybrid || Location: Vancouver, BC, Canada & Online.
+
+- [Open Source Hardware Conference (OSHOP) 2027](https://www.oshop-network.de/konferenz-2026/)
+    > Date: 8th - 9th September, 2027 || Mode: Pending || Location: Pending.
+
+- [Open Nexus India 2027](https://events.linuxfoundation.org/open-nexus-india/)
+    > Date: 9th - 10th September, 2027 || Mode: Pending || Location: Bengaluru, India.
+
+- [DjangoCon US 2027](https://2027.djangocon.us/)
+    > Date: 13th - 17th September, 2027 || Mode: Hybrid || Location: Riverside Convention Center, Riverside, California, USA.
+
+- [AGNTCon + MCPCon Europe 2027](https://events.linuxfoundation.org/agntcon-mcpcon-europe-2027/)
+    > Date: 15th - 16th September, 2027 || Mode: In-person || Location: London, England.
+
+- [Texas Linux Fest 2027](https://www.texaslinuxfest.org/)
+    > Date: 17th - 18th September, 2027 || Mode: In-person || Location: Texas, USA (venue TBA).
+
+- [CppCon 2027](https://cppcon.org/)
+    > Date: 18th - 24th September, 2027 || Mode: Pending || Location: Aurora, Colorado, USA.
+
+- [Open Source Summit Europe 2027](https://events.linuxfoundation.org/open-source-summit-europe-2027/)
+    > Date: 20th - 22nd September, 2027 || Mode: In-person || Location: Glasgow, Scotland.
+
+- [Embedded Open Source Summit Europe](https://events.linuxfoundation.org/embedded-open-source-summit-europe/)
+    > Date: 20th - 22nd September, 2027 || Mode: In-person || Location: Glasgow, Scotland.
+
+- [LF Energy Summit Europe 2027](https://events.linuxfoundation.org/lfenergysummit-europe-2027/)
+    > Date: 29th - 30th September, 2027 || Mode: In-person || Location: Amsterdam, Netherlands.
 
 </details>
 
@@ -132,29 +226,51 @@ The calendar is automatically updated daily, ensuring you always have the latest
 <details open>
  <summary><h2> October :sparkles: </h2></summary>
 
-- [PyTorch Conference 2027](https://events.linuxfoundation.org/pytorch-conference-2027/)
-> Date: October 6th - 7th, 2027 || Mode: In-person || Location: San Jose, Califonia, USA. 
+- [OCP Global Summit 2027](https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit)
+    > Date: 4th - 7th October, 2027 || Mode: In-person || Location: Moscone Center, San Francisco, CA, USA.
 
-- [Open Source Summit Korea](https://events.linuxfoundation.org/open-source-summit-korea/)
-> Date: October 14th - 15th, 2027 || Mode: In-person || Location: Seoul, Korea
+- [PyTorch Conference 2027](https://events.linuxfoundation.org/pytorch-conference-2027/)
+    > Date: 6th - 7th October, 2027 || Mode: In-person || Location: San Jose, CA, USA.
+
+- [ROSCon Global 2027](https://roscon.ros.org/2027/)
+    > Date: 12th - 14th October, 2027 || Mode: In-person || Location: ICE Kraków Congress Centre, Kraków, Poland.
+
+- [Open Source Summit Korea 2027](https://events.linuxfoundation.org/open-source-summit-korea/)
+    > Date: 14th - 15th October, 2027 || Mode: In-person || Location: Seoul, South Korea.
 
 - [All Things Open 2027](https://allthingsopen.org/events/all-things-open-2027)
-> Date: October 17th - 19th, 2027 || Mode: In-person || Location: Raleigh, North Carolina, USA
+    > Date: 17th - 19th October, 2027 || Mode: In-person || Location: Raleigh Convention Center, Raleigh, NC, USA.
 
- 
-  
 </details>
 
 <details open>
  <summary><h2> November :sparkles: </h2></summary>
-  
 
+- [AGNTSummit New York City 2027](https://events.linuxfoundation.org/agntsummit-new-york-city/)
+    > Date: 1st - 2nd November, 2027 || Mode: In-person || Location: New York, NY, USA.
+
+- [Nerdearla España 2027](https://nerdearla.com/en/sp/)
+    > Date: 3rd - 5th November, 2027 || Mode: In-person || Location: La Nave, Madrid, Spain.
+
+- [KubeCon + CloudNativeCon North America 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027/)
+    > Date: 8th - 11th November, 2027 || Mode: In-person || Location: New Orleans, LA, USA.
+
+- [AGNTSummit Nairobi 2027](https://events.linuxfoundation.org/agntsummit-nairobi/)
+    > Date: 17th - 18th November, 2027 || Mode: In-person || Location: Nairobi, Kenya.
 
 </details>
 
 <details open>
  <summary><h2> December :sparkles: </h2></summary>
 
+- [Open Source Summit Japan 2027](https://events.linuxfoundation.org/open-source-summit-japan-2027/)
+    > Date: 6th - 8th December, 2027 || Mode: In-person || Location: Tokyo, Japan.
+
+- [Embedded Open Source Summit](https://events.linuxfoundation.org/embedded-open-source-summit-japan/)
+    > Date: 6th - 8th December, 2027 || MOde: In-person || Location: Tokyo, Japan
+
+- [Open Compliance Summit 2027](https://events.linuxfoundation.org/open-compliance-summit-2027/)
+    > Date: 9th - 10th December, 2027 || Mode: In-person || Location: Tokyo, Japan.
 
 </details>
 
