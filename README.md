@@ -1,6 +1,6 @@
 # <p align="center"> Open Source Events to attend in 2027 :sparkles: </p>
 
-This is a collection of Open Source events or conferences to look out for in 2026.
+This is a collection of Open Source events or conferences to look out for in 2027.
 
 How can you make the best out of these events or conferences?
 
@@ -13,7 +13,7 @@ How can you make the best out of these events or conferences?
 - Sponsor an event.
 - Checkout for grants or financial aid offered by the conference.
 
-If you are interested in contributing to this project, kindly read the [contribution guideline](https://github.com/Everything-Open-Source/open-source-events/blob/main/contributing.md).
+If you are interested in contributing to this project, kindly read the [contribution guideline](https://github.com/EverythingOpenSource/open-source-events/blob/main/contributing.md).
 
 <details>
 <summary>
