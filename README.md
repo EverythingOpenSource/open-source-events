@@ -13,7 +13,7 @@ How can you make the best out of these events or conferences?
 - Sponsor an event.
 - Checkout for grants or financial aid offered by the conference.
 
-If you are interested in contributing to this project, kindly read the [contribution guideline](https://github.com/EverythingOpenSource/open-source-events/blob/main/contributing.md).
+If you are interested in contributing to this project, kindly read the [contribution guideline](https://github.com/EverythingOpenSource/open-source-events/blob/main/CONTRIBUTING.md).
 
 <details>
 <summary>
