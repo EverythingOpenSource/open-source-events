@@ -73,7 +73,7 @@ Copy this example and replace the details:
 ## Keeping the list consistent
 
 - Put each event under the month it starts in.
-- Keep the events in each month in date order. When two events start on the same day, put the shorter one first.
+- Keep the events in each month in date order.
 - Indent the details line with four spaces and start it with `>`, so it shows as a quote under the event.
 - Leave a blank line between events.
 - Update an event when its details are announced, for example when a `Pending` mode or location becomes known.
