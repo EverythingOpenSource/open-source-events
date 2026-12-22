@@ -24,6 +24,11 @@ If you haven't contributed on GitHub before, GitHub's guide to [contributing to 
    git checkout -b add-<event-name>
    ```
 
+   Replace the placeholders before you run these commands:
+
+   - `<your-username>`: your GitHub username, for example `https://github.com/octocat/open-source-events.git`.
+   - `<event-name>`: a short name for your branch, usually the event's name in lowercase with hyphens, for example `git checkout -b add-pycon-us-2027`.
+
 3. **Edit `README.md`.** Add the event under the right month, in date order (see the rules below).
 4. **Commit and push** your change:
 
@@ -32,6 +37,8 @@ If you haven't contributed on GitHub before, GitHub's guide to [contributing to 
    git commit -m "Add <Event name> to <Month> events"
    git push origin add-<event-name>
    ```
+
+   Replace `<Event name>` and `<Month>` in the commit message, for example `"Add PyCon US 2027 to May events"`. In the push command, `<event-name>` is the same as in step 2.
 
 5. **Open a pull request** from your branch to `main`. The pull request template has a short checklist. Please go through it before you submit.
 
