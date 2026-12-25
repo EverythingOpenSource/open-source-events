@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Source Events · Everything Open Source</title>
+  <meta name="description" content="Open source conferences and events from around the world, collected by the Everything Open Source community.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#events">Skip to events</a>
+
+  <!-- Nav: edge-aligned, the community's name and the repository -->
+  <nav class="nav" aria-label="Site">
+    <div class="container nav-row">
+      <span class="wordmark">Everything Open Source</span>
+      <a class="nav-link" href="https://github.com/EverythingOpenSource/open-source-events">The repository</a>
+    </div>
+  </nav>
+
+  <!-- Hero (Split): the head on five columns, a session on seven -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Open source events</h1>
+        <p class="lead">Conferences where you can speak, volunteer, sponsor or simply show up.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/EverythingOpenSource/open-source-events/blob/main/contributing.md">Add an event</a>
+          <a class="btn" href="webcal://jonamarkin.github.io/ose-calendar/events.ics">Subscribe to the calendar</a>
+        </div>
+      </div>
+
+      <!-- The session: the repo's real build command, its real output, then the next event -->
+      <div class="session">
+        <pre class="session-body"><span class="prompt">~ $</span> <span id="cmd">node scripts/build-events-json.mjs</span>
+<span class="out" id="out"></span></pre>
+
+        <!-- app.js fills this with the next upcoming event -->
+        <article class="next" id="next" aria-labelledby="next-name" hidden>
+          <p class="comment"># next event</p>
+          <h2 class="next-name" id="next-name"><a id="next-link" target="_blank" rel="noopener"></a></h2>
+          <dl class="next-cells">
+            <div><dt>when</dt><dd><span id="next-days"></span> <span id="next-month"></span></dd></div>
+            <div><dt>where</dt><dd id="next-where"></dd></div>
+            <div><dt>format</dt><dd id="next-mode"></dd></div>
+            <div><dt>dates</dt><dd id="next-dates"></dd></div>
+            <div><dt>starts in</dt><dd id="next-in"></dd></div>
+          </dl>
+          <button type="button" class="btn btn-primary" id="next-ics">+ Calendar</button>
+        </article>
+      </div>
+    </div>
+  </header>
+
+  <main id="events">
+    <!-- The catalogue: filters over a ruled list. Filter state is mirrored in the URL. -->
+    <section class="catalogue" aria-label="Events">
+      <div class="container">
+        <div class="sheet">
+        <form class="filters" id="filters" role="search" onsubmit="return false">
+          <label class="field field-search">
+            <span>Find an event</span>
+            <input type="search" id="q" placeholder="Name, city or country" autocomplete="off">
+          </label>
+
+          <fieldset class="seg">
+            <legend class="visually-hidden">When</legend>
+            <label><input type="radio" name="when" value="upcoming" checked><span>Upcoming</span></label>
+            <label><input type="radio" name="when" value="past"><span>Past</span></label>
+            <label><input type="radio" name="when" value="all"><span>All</span></label>
+          </fieldset>
+
+          <label class="field">
+            <span>Year</span>
+            <select id="year"><option value="">Any</option></select>
+          </label>
+          <label class="field">
+            <span>Format</span>
+            <select id="mode">
+              <option value="">Any</option>
+              <option value="In-person">In-person</option>
+              <option value="Online">Online</option>
+              <option value="Hybrid">Hybrid</option>
+              <option value="TBA">To be announced</option>
+            </select>
+          </label>
+        </form>
+
+        <p class="result-count" id="count" aria-live="polite"></p>
+
+        <!-- app.js renders the events here, grouped by month -->
+        <div id="list" class="list">
+          <p class="state">Loading events…</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Figures: the list's own counts, computed from events.json -->
+    <section class="figures-band" aria-labelledby="figures-head">
+      <div class="container">
+        <h2 id="figures-head">The list in numbers</h2>
+        <dl class="figures">
+          <div class="figure-cell figure-open"><dt>Upcoming</dt><dd class="num-fig" id="stat-upcoming"></dd></div>
+          <div class="figure-cell"><dt>Listed in total</dt><dd class="num-fig" id="stat-total"></dd></div>
+          <div class="figure-cell"><dt>Upcoming you can join online</dt><dd class="num-fig" id="stat-online"></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Conversational FAQ: the page's own notes, set as questions -->
+    <section class="faq" aria-labelledby="faq-head">
+      <div class="container faq-grid">
+        <h2 id="faq-head">Before you go</h2>
+        <div class="faq-rows">
+          <div class="faq-row">
+            <h3>Is an event missing?</h3>
+            <p>Add it to this year’s markdown list in
+              <a href="https://github.com/EverythingOpenSource/open-source-events">open-source-events</a>,
+              and it shows up here after your pull request is merged.</p>
+          </div>
+          <div class="faq-row">
+            <h3>Can I follow along in my calendar?</h3>
+            <p>Subscribe to the community calendar feed, or use “+ Calendar” on any upcoming event to save just that one.</p>
+          </div>
+          <div class="faq-row">
+            <h3>Are the dates right?</h3>
+            <p>Listings come from community contributions. Check dates on each event’s own site before you travel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: a letter close, a sign-off and the date the list was built -->
+  <footer class="footer">
+    <div class="container footer-row">
+      <p class="signoff">Every listing here was added by someone in the community.</p>
+      <p class="fine">Kept by Everything Open Source. <span id="generated"></span></p>
+    </div>
+  </footer>
+
+  <template id="event-tpl">
+    <article class="event">
+      <time class="when">
+        <span class="days"></span>
+        <span class="mon"></span>
+      </time>
+      <div class="body">
+        <h3><a class="name" target="_blank" rel="noopener"></a></h3>
+        <p class="meta">
+          <span class="where"></span>
+          <span class="date-text"></span>
+        </p>
+      </div>
+      <div class="side">
+        <span class="badge"></span>
+        <button type="button" class="btn ics" title="Download a calendar file for this event">+ Calendar</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
